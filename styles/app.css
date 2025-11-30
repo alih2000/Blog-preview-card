@@ -1,0 +1,109 @@
+/* fonts */
+
+@font-face {
+    font-family: "Figtree-ExtraBold";
+    src: url(/fonts/static/Figtree-ExtraBold.ttf);
+    font-size: 24px;
+}
+
+@font-face {
+    font-family: "Figtree-Medium";
+    src: url(/fonts/static/Figtree-Medium.ttf);
+    font-size: 16px;
+}
+
+
+
+/* main styles */
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root{
+    --yellow-color : #F4D04E;
+    --gray-950-color: #111111;
+    --gray-500-color : #6B6B6B; 
+    --white-color : #FFFFFF;
+}
+
+
+body{
+    font-family: "Figtree-Medium";
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: var(--yellow-color);
+}
+
+
+.main-box{
+    padding: 24px;
+    height: 522px;
+    width: 384px;
+    background-color: var(--white-color);
+    border-radius: 20px;
+    border: 1px solid var(--gray-950-color);
+    box-shadow: 8px 8px 0 0  rgba(0, 0, 0, 1);
+}
+.header{
+    margin-bottom: 24px;
+}
+.header_logo{
+    border-radius: 10px;
+}
+
+.main{
+
+}
+.main__object{
+    color: var(--gray-950-color);
+    font-family: "Figtree-ExtraBold";
+    font-size: 14px;
+    padding: 4px 12px;
+    background-color: var(--yellow-color);
+    border-radius: 4px;
+    display: inline-block;
+    
+}
+.main__date{
+    margin-bottom: 12px;
+    margin-top: 12px;
+    font-size: 14px;
+    color: var(--gray-950-color);
+}
+.main__title{
+    color: var(--gray-950-color);
+    font-family: "Figtree-ExtraBold";
+    margin-bottom: 12px;
+}
+.main__text{
+    color: var(--gray-500-color);
+    font-size: 16px;
+}
+
+
+.footer{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    column-gap: 12px;
+    margin-top: 24px;
+}
+.footer__img{
+    width: 32px;
+    height: 32px;
+}
+.footer__name{
+    color: var(--gray-950-color);
+    font-family: "Figtree-ExtraBold";
+    font-size: 14px;
+}
+
+.main__title:hover{
+    color: var(--yellow-color);
+    cursor: pointer;
+}
